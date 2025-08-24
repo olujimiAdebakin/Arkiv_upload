@@ -259,8 +259,9 @@ The base URL for the API is configurable via the `BASE_PATH` environment variabl
     "_id": "65b93d0f0c0f8e0d4c8b4569",
     "userId": "65b93d0f0c0f8e0d4c8b4567",
     "name": "My New Integration Key",
-    "displayKey": "sk_live_abcd...",
-    "rawKey": "sk_live_abcdef1234567890abcdef1234567890",
+    "displayKey": "SECRET_KEY_EXAMPLE",
+"rawKey": "SECRET_KEY_EXAMPLE",
+
     "createdAt": "2024-01-31T12:10:00.000Z",
     "updatedAt": "2024-01-31T12:10:00.000Z"
   }
@@ -282,7 +283,8 @@ The base URL for the API is configurable via the `BASE_PATH` environment variabl
       "_id": "65b93d0f0c0f8e0d4c8b4569",
       "userId": "65b93d0f0c0f8e0d4c8b4567",
       "name": "My New Integration Key",
-      "displayKey": "sk_live_abcd...",
+      "displayKey": "SECRET_KEY_EXAMPLE",
+     "rawKey": "SECRET_KEY_EXAMPLE",
       "createdAt": "2024-01-31T12:10:00.000Z",
       "updatedAt": "2024-01-31T12:10:00.000Z",
       "lastUsedAt": null
